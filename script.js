@@ -1,4 +1,4 @@
-const API_KEY = "c65fcde9";
+// const API_KEY = "c65fcde9";
 const cardsEl = document.querySelector(".cards");
 const searchEl = document.querySelector(".search");
 
@@ -9,7 +9,7 @@ async function fetchMovies(query) {
     showLoading();
 
     const { data } = await axios.get(
-      `https://www.omdbapi.com/?apikey=${API_KEY}&s=${query}`
+      `https://www.omdbapi.com/?apikey=c65fcde9&s=${query}`
     );
 
     if (data.Response === "False") {
